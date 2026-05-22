@@ -1,0 +1,63 @@
+<!-- Ejemplo sencillo de galería con radio buttons y CSS -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Galería Simple</title>
+  <style>
+    .galeria-grande {
+      display: none;
+    }
+    #img1:checked ~ .contenedor .grande1 {
+      display: block;
+    }
+    #img2:checked ~ .contenedor .grande2 {
+      display: block;
+    }
+
+        #img3:checked ~ .contenedor .grande3 {
+      display: block;
+    }
+    /* Oculta los radios */
+    input[type="radio"] {
+      display: none;
+    }
+    .miniaturas img {
+      width: 100px;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    input[type="radio"]:checked + label img {
+      border: 2px solid #0078d7;
+    }
+  </style>
+</head>
+<body>
+  <!-- Radios ocultos -->
+  <input type="radio" name="galeria" id="img1" checked>
+  <input type="radio" name="galeria" id="img2">
+  <input type="radio" name="galeria" id="img3">
+  <!-- Miniaturas -->
+  <div class="miniaturas">
+    <label for="img1"><img src="img/km1.jpg" alt="Miniatura 1"></label>
+    <label for="img2"><img src="img/servicios02.jpg" alt="Miniatura 3"></label>
+    <label for="img3"><img src="img/CAMINO.jpg" alt="Miniatura 2"></label>
+  </div>
+  <!-- Imágenes grandes -->
+  <div class="contenedor">
+    <div class="galeria-grande grande1">
+      <img src="img/km1.jpg" width="400" alt="Grande 1">
+      <p>Descripción de la imagen 1</p>
+    </div>
+    <div class="galeria-grande grande2">
+      <img src="img/servicios02Grande.jpg" width="400" alt="Grande 2">
+      <p>Descripción de la imagen 2</p>
+    </div>
+
+    <div class="galeria-grande grande3">
+      <img src="img/CAMINO.jpg" width="400" alt="Grande 3">
+      <p>Descripción de la imagen 2</p>
+    </div>
+  </div>
+</body>
+</html>

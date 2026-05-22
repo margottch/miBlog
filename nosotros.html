@@ -1,0 +1,180 @@
+ <style>
+        /* Estilos básicos */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        
+        header {
+            background: #6a3093;
+            color: rgb(5, 3, 3);
+            padding: 20px 0;
+            text-align: center;
+        }
+        
+        nav {
+            background: #f4f4f4;
+            padding: 10px;
+        }
+        
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            padding: 5px 10px;
+        }
+        
+        nav a:hover {
+            background: #c304042f;
+        }
+        
+        section {
+            padding: 20px;
+            margin: 10px 0;
+            border-bottom: 1px solid #161010;
+        }
+        
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+        
+        img {
+            max-width: 100%;
+        }
+    </style>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <link rel="stylesheet" href="estilos.css">
+   <link rel="preconneect" href="https://fonts.google.com/selection">
+    <link href="https://fonts.google.com/specimen/Bitcount+Grid+Double" rel="stylesheet"> 
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+         <div class="contenedor"> 
+            <div class="menu">
+                    <p>ANA MARGOT TINTAYA CHOQUE</p>
+                    
+                    <!-- lista desordenada -->
+                
+
+                        <nav>
+                            <ul class="navegacion">
+                                <li><a href="sobre-mi.html">Sobre mi</a></li>
+                               <li><a href="servicios.html">Servicios</a></li>
+                                <li><a href="trabajos.html">Mis trabajos</a></li>
+                                <li><a href="por-que-trabajar-conmigo.html">¿trabja conmig?</a></li>
+                                <li><a href="blog.html">Blog</a></li>
+                                <li><a href="nosotros.html">Nosotros</a></li>     </ul>
+                        </nav>
+                </div>
+                
+                <div class="titular">
+                    <h1 >Ana Margot </h1>
+                    <h2>Diseñador & Diseñador Web</h2>
+                    <a href="nosotros.html"
+                    target="_blank">Ver mis trajos</a>
+                </div>
+        </div>
+    </header>
+    
+    <!-- Menú de navegación -->
+
+    
+    <!-- Sección Sobre mí -->
+    <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <img src="https://via.placeholder.com/200" alt="Mi foto">
+        <p>Hola! Soy un estudiante de desarrollo web. Me encanta aprender a crear páginas web y este es mi primer proyecto.</p>
+        <p>Actualmente estoy aprendiendo HTML y CSS, y pronto empezaré con JavaScript.</p>
+    </section>
+    
+    <!-- Sección Servicios -->
+    <section id="servicios">
+        <h2>Servicios</h2>
+        <div>
+            <h3>Diseño Web Básico</h3>
+            <p>Creo páginas web simples pero efectivas para pequeños negocios.</p>
+        </div>
+        <div>
+            <h3>Maquetación HTML/CSS</h3>
+            <p>Convierto diseños en código limpio y semántico.</p>
+        </div>
+    </section>
+    
+    <!-- Sección Trabajos -->
+    <section id="trabajos">
+        <h2>Mis Trabajos</h2>
+        <div>
+            <h3>Página para panadería</h3>
+            <img src="https://via.placeholder.com/300x200" alt="Proyecto panadería">
+        </div>
+        <div>
+            <h3>Blog personal</h3>
+            <img src="https://via.placeholder.com/300x200" alt="Blog personal">
+        </div>
+    </section>
+    
+    <!-- Sección ¿Por qué trabajar conmigo? -->
+    <section id="porque">
+        <h2>¿Por qué trabajar conmigo?</h2>
+        <ul>
+            <li>Dedicación al 100%</li>
+            <li>Aprendo rápido</li>
+            <li>Precios accesibles para estudiantes</li>
+        </ul>
+    </section>
+    
+    <!-- Sección Blog -->
+    <section id="blog">
+        <h2>Blog</h2>
+        <article>
+            <h3>Mis primeros pasos en HTML</h3>
+            <p>Comparto mi experiencia aprendiendo las bases del desarrollo web...</p>
+        </article>
+    </section>
+    
+    <!-- Sección Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+            
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje"></textarea>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+    
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2023 Mi Primera Página Web - Aprendiendo a programar</p>
+    </footer>
+</body>
+</html>
+</html>
